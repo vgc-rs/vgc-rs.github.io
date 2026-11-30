@@ -35,14 +35,19 @@
       "date": "2026-11-07",
       "type": "league-challenge",
       "players": 12
+    },
+    {
+      "date": "2026-11-28",
+      "type": "league-challenge",
+      "players": 7
     }
   ],
   "players": [
     {
       "place": 1,
       "name": "Felipe Miller",
-      "points": 66,
-      "tournaments": 7,
+      "points": 68,
+      "tournaments": 8,
       "results": [
         6,
         24,
@@ -50,14 +55,15 @@
         8,
         10,
         4,
-        5
+        5,
+        2
       ]
     },
     {
       "place": 2,
       "name": "Andrei Fredes",
-      "points": 56,
-      "tournaments": 7,
+      "points": 62,
+      "tournaments": 8,
       "results": [
         2,
         23,
@@ -65,14 +71,15 @@
         3,
         7,
         8,
-        2
+        2,
+        6
       ]
     },
     {
       "place": 3,
       "name": "Wagner Dutra",
-      "points": 52,
-      "tournaments": 6,
+      "points": 57,
+      "tournaments": 7,
       "results": [
         null,
         13,
@@ -80,14 +87,15 @@
         6,
         8,
         11,
-        6
+        6,
+        5
       ]
     },
     {
       "place": 4,
       "name": "João Schopf",
-      "points": 44,
-      "tournaments": 3,
+      "points": 51,
+      "tournaments": 4,
       "results": [
         null,
         22,
@@ -95,11 +103,28 @@
         null,
         null,
         13,
-        9
+        9,
+        7
       ]
     },
     {
       "place": 5,
+      "name": "Leonardo Ritter",
+      "points": 43,
+      "tournaments": 4,
+      "results": [
+        null,
+        14,
+        null,
+        null,
+        null,
+        14,
+        11,
+        4
+      ]
+    },
+    {
+      "place": 6,
       "name": "Gustavo Pereira",
       "points": 39,
       "tournaments": 3,
@@ -110,22 +135,8 @@
         null,
         null,
         null,
-        8
-      ]
-    },
-    {
-      "place": 5,
-      "name": "Leonardo Ritter",
-      "points": 39,
-      "tournaments": 3,
-      "results": [
-        null,
-        14,
-        null,
-        null,
-        null,
-        14,
-        11
+        8,
+        null
       ]
     },
     {
@@ -140,6 +151,7 @@
         5,
         4,
         9,
+        null,
         null
       ]
     },
@@ -155,6 +167,7 @@
         null,
         1,
         10,
+        null,
         null
       ]
     },
@@ -170,6 +183,7 @@
         null,
         null,
         7,
+        null,
         null
       ]
     },
@@ -185,7 +199,8 @@
         1,
         11,
         null,
-        4
+        4,
+        null
       ]
     },
     {
@@ -200,11 +215,28 @@
         null,
         2,
         null,
+        null,
         null
       ]
     },
     {
       "place": 12,
+      "name": "Rafael Costa",
+      "points": 23,
+      "tournaments": 3,
+      "results": [
+        null,
+        17,
+        null,
+        null,
+        null,
+        5,
+        null,
+        1
+      ]
+    },
+    {
+      "place": 13,
       "name": "Jorginho O Jorgador",
       "points": 22,
       "tournaments": 2,
@@ -215,21 +247,7 @@
         null,
         null,
         12,
-        10
-      ]
-    },
-    {
-      "place": 12,
-      "name": "Rafael Costa",
-      "points": 22,
-      "tournaments": 2,
-      "results": [
-        null,
-        17,
-        null,
-        null,
-        null,
-        5,
+        10,
         null
       ]
     },
@@ -245,6 +263,7 @@
         null,
         null,
         2,
+        null,
         null
       ]
     },
@@ -260,6 +279,7 @@
         null,
         null,
         1,
+        null,
         null
       ]
     },
@@ -275,6 +295,7 @@
         null,
         9,
         null,
+        null,
         null
       ]
     },
@@ -287,6 +308,7 @@
         null,
         11,
         3,
+        null,
         null,
         null,
         null,
@@ -305,7 +327,8 @@
         4,
         6,
         null,
-        3
+        3,
+        null
       ]
     },
     {
@@ -320,7 +343,8 @@
         null,
         null,
         6,
-        7
+        7,
+        null
       ]
     },
     {
@@ -335,6 +359,7 @@
         7,
         5,
         null,
+        null,
         null
       ]
     },
@@ -346,6 +371,7 @@
       "results": [
         null,
         12,
+        null,
         null,
         null,
         null,
@@ -365,7 +391,8 @@
         null,
         null,
         null,
-        12
+        12,
+        null
       ]
     },
     {
@@ -376,6 +403,7 @@
       "results": [
         null,
         10,
+        null,
         null,
         null,
         null,
@@ -395,6 +423,7 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
@@ -410,6 +439,7 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
@@ -421,6 +451,7 @@
       "results": [
         null,
         8,
+        null,
         null,
         null,
         null,
@@ -440,7 +471,8 @@
         2,
         3,
         null,
-        1
+        1,
+        null
       ]
     },
     {
@@ -451,6 +483,7 @@
       "results": [
         1,
         5,
+        null,
         null,
         null,
         null,
@@ -470,6 +503,7 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
@@ -482,6 +516,7 @@
         null,
         null,
         5,
+        null,
         null,
         null,
         null,
@@ -500,6 +535,7 @@
         null,
         null,
         3,
+        null,
         null
       ]
     },
@@ -511,6 +547,7 @@
       "results": [
         null,
         4,
+        null,
         null,
         null,
         null,
@@ -530,7 +567,24 @@
         null,
         null,
         null,
+        null,
         null
+      ]
+    },
+    {
+      "place": 34,
+      "name": "João Pierret",
+      "points": 3,
+      "tournaments": 1,
+      "results": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        3
       ]
     },
     {
@@ -545,11 +599,12 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 35,
+      "place": 36,
       "name": "Matheus Saueressig",
       "points": 2,
       "tournaments": 1,
@@ -560,11 +615,12 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 36,
+      "place": 37,
       "name": "Pedro Dias",
       "points": 1,
       "tournaments": 1,
@@ -572,6 +628,7 @@
         null,
         null,
         1,
+        null,
         null,
         null,
         null,
