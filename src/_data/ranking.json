@@ -40,14 +40,19 @@
       "date": "2026-11-28",
       "type": "league-challenge",
       "players": 7
+    },
+    {
+      "date": "2026-12-12",
+      "type": "league-challenge",
+      "players": 13
     }
   ],
   "players": [
     {
       "place": 1,
       "name": "Felipe Miller",
-      "points": 68,
-      "tournaments": 8,
+      "points": 81,
+      "tournaments": 9,
       "results": [
         6,
         24,
@@ -56,14 +61,15 @@
         10,
         4,
         5,
-        2
+        2,
+        13
       ]
     },
     {
       "place": 2,
       "name": "Andrei Fredes",
-      "points": 62,
-      "tournaments": 8,
+      "points": 72,
+      "tournaments": 9,
       "results": [
         2,
         23,
@@ -72,14 +78,15 @@
         7,
         8,
         2,
-        6
+        6,
+        10
       ]
     },
     {
       "place": 3,
       "name": "Wagner Dutra",
-      "points": 57,
-      "tournaments": 7,
+      "points": 66,
+      "tournaments": 8,
       "results": [
         null,
         13,
@@ -88,14 +95,15 @@
         8,
         11,
         6,
-        5
+        5,
+        9
       ]
     },
     {
       "place": 4,
       "name": "João Schopf",
-      "points": 51,
-      "tournaments": 4,
+      "points": 62,
+      "tournaments": 5,
       "results": [
         null,
         22,
@@ -104,7 +112,8 @@
         null,
         13,
         9,
-        7
+        7,
+        11
       ]
     },
     {
@@ -120,7 +129,8 @@
         null,
         14,
         11,
-        4
+        4,
+        null
       ]
     },
     {
@@ -136,11 +146,46 @@
         null,
         null,
         8,
+        null,
         null
       ]
     },
     {
       "place": 7,
+      "name": "Jorginho O Jorgador",
+      "points": 34,
+      "tournaments": 3,
+      "results": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        12,
+        10,
+        null,
+        12
+      ]
+    },
+    {
+      "place": 8,
+      "name": "Robson Bittencourt",
+      "points": 32,
+      "tournaments": 6,
+      "results": [
+        3,
+        6,
+        null,
+        1,
+        11,
+        null,
+        4,
+        null,
+        7
+      ]
+    },
+    {
+      "place": 9,
       "name": "Augusto Grovermann",
       "points": 32,
       "tournaments": 5,
@@ -152,11 +197,12 @@
         4,
         9,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 8,
+      "place": 10,
       "name": "Lucas Di Mare",
       "points": 31,
       "tournaments": 3,
@@ -168,11 +214,12 @@
         1,
         10,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 9,
+      "place": 11,
       "name": "Gustavo Felipe Sá Brito",
       "points": 28,
       "tournaments": 2,
@@ -184,27 +231,29 @@
         null,
         7,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 10,
-      "name": "Robson Bittencourt",
+      "place": 12,
+      "name": "Rafael Costa",
       "points": 25,
-      "tournaments": 5,
+      "tournaments": 4,
       "results": [
-        3,
-        6,
+        null,
+        17,
+        null,
+        null,
+        null,
+        5,
         null,
         1,
-        11,
-        null,
-        4,
-        null
+        2
       ]
     },
     {
-      "place": 11,
+      "place": 13,
       "name": "Paulo Gross",
       "points": 24,
       "tournaments": 3,
@@ -216,46 +265,15 @@
         2,
         null,
         null,
-        null
-      ]
-    },
-    {
-      "place": 12,
-      "name": "Rafael Costa",
-      "points": 23,
-      "tournaments": 3,
-      "results": [
         null,
-        17,
-        null,
-        null,
-        null,
-        5,
-        null,
-        1
-      ]
-    },
-    {
-      "place": 13,
-      "name": "Jorginho O Jorgador",
-      "points": 22,
-      "tournaments": 2,
-      "results": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        12,
-        10,
         null
       ]
     },
     {
       "place": 14,
       "name": "Matheus Martins",
-      "points": 17,
-      "tournaments": 2,
+      "points": 21,
+      "tournaments": 3,
       "results": [
         null,
         15,
@@ -264,11 +282,29 @@
         null,
         2,
         null,
-        null
+        null,
+        4
       ]
     },
     {
-      "place": 14,
+      "place": 15,
+      "name": "Fernando Zanutto",
+      "points": 19,
+      "tournaments": 4,
+      "results": [
+        null,
+        null,
+        null,
+        4,
+        6,
+        null,
+        3,
+        null,
+        6
+      ]
+    },
+    {
+      "place": 16,
       "name": "Nicolas Camargo",
       "points": 17,
       "tournaments": 2,
@@ -280,11 +316,12 @@
         null,
         1,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 16,
+      "place": 17,
       "name": "Lucas Raupp",
       "points": 16,
       "tournaments": 2,
@@ -296,11 +333,29 @@
         9,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 17,
+      "place": 18,
+      "name": "Pedro Afonso",
+      "points": 14,
+      "tournaments": 4,
+      "results": [
+        null,
+        null,
+        null,
+        2,
+        3,
+        null,
+        1,
+        null,
+        8
+      ]
+    },
+    {
+      "place": 19,
       "name": "Luiz Rosa",
       "points": 14,
       "tournaments": 2,
@@ -312,27 +367,29 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 18,
-      "name": "Fernando Zanutto",
+      "place": 20,
+      "name": "Bruno Pessanha",
       "points": 13,
-      "tournaments": 3,
+      "tournaments": 2,
       "results": [
         null,
+        8,
         null,
         null,
-        4,
-        6,
         null,
-        3,
-        null
+        null,
+        null,
+        null,
+        5
       ]
     },
     {
-      "place": 19,
+      "place": 20,
       "name": "Jean Krummenauer",
       "points": 13,
       "tournaments": 2,
@@ -344,11 +401,12 @@
         null,
         6,
         7,
+        null,
         null
       ]
     },
     {
-      "place": 20,
+      "place": 22,
       "name": "Rodrigo Peçanha",
       "points": 12,
       "tournaments": 2,
@@ -360,11 +418,12 @@
         5,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 21,
+      "place": 23,
       "name": "João Mazoka",
       "points": 12,
       "tournaments": 1,
@@ -376,11 +435,12 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 21,
+      "place": 23,
       "name": "Renan Magnani",
       "points": 12,
       "tournaments": 1,
@@ -392,11 +452,12 @@
         null,
         null,
         12,
+        null,
         null
       ]
     },
     {
-      "place": 23,
+      "place": 25,
       "name": "Eduardo Moreira",
       "points": 10,
       "tournaments": 1,
@@ -408,11 +469,12 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 23,
+      "place": 25,
       "name": "Isaac Moreira",
       "points": 10,
       "tournaments": 1,
@@ -424,11 +486,12 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 25,
+      "place": 27,
       "name": "Lucas Leite",
       "points": 9,
       "tournaments": 2,
@@ -440,43 +503,29 @@
         null,
         null,
         null,
-        null
-      ]
-    },
-    {
-      "place": 26,
-      "name": "Bruno Pessanha",
-      "points": 8,
-      "tournaments": 1,
-      "results": [
         null,
-        8,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ]
-    },
-    {
-      "place": 27,
-      "name": "Pedro Afonso",
-      "points": 6,
-      "tournaments": 3,
-      "results": [
-        null,
-        null,
-        null,
-        2,
-        3,
-        null,
-        1,
         null
       ]
     },
     {
       "place": 28,
+      "name": "Nina Araujo",
+      "points": 7,
+      "tournaments": 3,
+      "results": [
+        null,
+        1,
+        null,
+        null,
+        null,
+        3,
+        null,
+        null,
+        3
+      ]
+    },
+    {
+      "place": 29,
       "name": "Leonel Kettenhuber",
       "points": 6,
       "tournaments": 2,
@@ -488,11 +537,12 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 29,
+      "place": 30,
       "name": "Matheus Lima",
       "points": 6,
       "tournaments": 1,
@@ -504,11 +554,29 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
     {
-      "place": 30,
+      "place": 31,
+      "name": "Aurélio Almeida",
+      "points": 5,
+      "tournaments": 2,
+      "results": [
+        null,
+        4,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1
+      ]
+    },
+    {
+      "place": 32,
       "name": "Bento Ribeiro",
       "points": 5,
       "tournaments": 1,
@@ -520,43 +588,12 @@
         null,
         null,
         null,
-        null
-      ]
-    },
-    {
-      "place": 31,
-      "name": "Nina Araujo",
-      "points": 4,
-      "tournaments": 2,
-      "results": [
-        null,
-        1,
-        null,
-        null,
-        null,
-        3,
         null,
         null
       ]
     },
     {
-      "place": 32,
-      "name": "Aurélio Almeida",
-      "points": 4,
-      "tournaments": 1,
-      "results": [
-        null,
-        4,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ]
-    },
-    {
-      "place": 32,
+      "place": 33,
       "name": "Felipe Ferreira",
       "points": 4,
       "tournaments": 1,
@@ -564,6 +601,7 @@
         null,
         null,
         4,
+        null,
         null,
         null,
         null,
@@ -584,7 +622,8 @@
         null,
         null,
         null,
-        3
+        3,
+        null
       ]
     },
     {
@@ -595,6 +634,7 @@
       "results": [
         null,
         3,
+        null,
         null,
         null,
         null,
@@ -616,6 +656,7 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
@@ -628,6 +669,7 @@
         null,
         null,
         1,
+        null,
         null,
         null,
         null,

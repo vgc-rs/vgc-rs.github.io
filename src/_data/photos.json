@@ -14502,5 +14502,111 @@
       "tw": 480,
       "th": 270
     }
+  ],
+  "2026-12-12": [
+    {
+      "src": "/photos/2026-12-12/001.webp",
+      "thumb": "/photos/2026-12-12/001-thumb.webp",
+      "w": 1600,
+      "h": 1200,
+      "tw": 480,
+      "th": 360
+    },
+    {
+      "src": "/photos/2026-12-12/002.webp",
+      "thumb": "/photos/2026-12-12/002-thumb.webp",
+      "w": 1600,
+      "h": 1200,
+      "tw": 480,
+      "th": 360
+    },
+    {
+      "src": "/photos/2026-12-12/003.webp",
+      "thumb": "/photos/2026-12-12/003-thumb.webp",
+      "w": 1200,
+      "h": 1600,
+      "tw": 360,
+      "th": 480
+    },
+    {
+      "src": "/photos/2026-12-12/004.webp",
+      "thumb": "/photos/2026-12-12/004-thumb.webp",
+      "w": 1600,
+      "h": 1200,
+      "tw": 480,
+      "th": 360
+    },
+    {
+      "src": "/photos/2026-12-12/005.webp",
+      "thumb": "/photos/2026-12-12/005-thumb.webp",
+      "w": 1200,
+      "h": 1600,
+      "tw": 360,
+      "th": 480
+    },
+    {
+      "src": "/photos/2026-12-12/006.webp",
+      "thumb": "/photos/2026-12-12/006-thumb.webp",
+      "w": 1600,
+      "h": 1200,
+      "tw": 480,
+      "th": 360
+    },
+    {
+      "src": "/photos/2026-12-12/007.webp",
+      "thumb": "/photos/2026-12-12/007-thumb.webp",
+      "w": 1200,
+      "h": 1600,
+      "tw": 360,
+      "th": 480
+    },
+    {
+      "src": "/photos/2026-12-12/008.webp",
+      "thumb": "/photos/2026-12-12/008-thumb.webp",
+      "w": 1200,
+      "h": 1600,
+      "tw": 360,
+      "th": 480
+    },
+    {
+      "src": "/photos/2026-12-12/009.webp",
+      "thumb": "/photos/2026-12-12/009-thumb.webp",
+      "w": 1200,
+      "h": 1600,
+      "tw": 360,
+      "th": 480
+    },
+    {
+      "src": "/photos/2026-12-12/010.webp",
+      "thumb": "/photos/2026-12-12/010-thumb.webp",
+      "w": 1200,
+      "h": 1600,
+      "tw": 360,
+      "th": 480
+    },
+    {
+      "src": "/photos/2026-12-12/011.webp",
+      "thumb": "/photos/2026-12-12/011-thumb.webp",
+      "w": 1200,
+      "h": 1600,
+      "tw": 360,
+      "th": 480
+    },
+    {
+      "src": "/photos/2026-12-12/012.webp",
+      "thumb": "/photos/2026-12-12/012-thumb.webp",
+      "w": 1200,
+      "h": 1600,
+      "tw": 360,
+      "th": 480
+    },
+    {
+      "src": "/photos/2026-12-12/013.webp",
+      "thumb": "/photos/2026-12-12/013-thumb.webp",
+      "w": 1600,
+      "h": 1200,
+      "tw": 480,
+      "th": 360
+    }
   ]
 }
