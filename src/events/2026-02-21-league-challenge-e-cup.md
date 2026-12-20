@@ -18,7 +18,7 @@ tournaments:
           - { place: 6, name: "Gustavo Pereira", record: "2-2-0" }
           - { place: 7, name: "Augusto Grovermann", record: "1-3-0" }
           - { place: 8, name: "Crediné Menezes Jr.", record: "0-1-0" }
-          - { place: 9, name: "Alexandre Brisa", record: "0-4-0" }
+          - { place: 9, name: "Nina Araujo", record: "0-4-0" }
   - name: "VG League Cup Fevereiro 2026"
     type: league-cup
     standings: /standings/2026-02-21-league-cup.jpg
