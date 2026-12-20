@@ -30,6 +30,7 @@
   { "name": "Ju Dantas", "aliases": [], "photo": null, "hidden": true },
   { "name": "Julia Borges", "aliases": ["Julia B."], "photo": "/assets/players/julia-borges.webp" },
   { "name": "Leandra Marx", "aliases": [], "photo": "/assets/players/leandra-marx.webp" },
+  { "name": "Leonardo Bernardes", "aliases": [], "photo": "/assets/players/leonardo-bernardes.webp" },
   { "name": "Leonardo Ritter", "nickname": "Leo", "aliases": ["Léo Ritter", "Leonardo R.", "Leozin"], "photo": "/assets/players/leo.webp", "majors": [{ "place": "Campeão", "events": ["Regional Curitiba 2026"] }, { "place": "Top 16", "events": ["Regional Curitiba 2023", "Regional Joinville 2024", "Regional Belo Horizonte 2026"] }] },
   { "name": "Leonel Kettenhuber", "aliases": [], "photo": "/assets/players/leonel-kettenhuber.webp" },
   { "name": "Lucas Di Mare", "aliases": ["Lucas di Mari", "Lucas D."], "photo": "/assets/players/lucas-di-mare.webp" },
