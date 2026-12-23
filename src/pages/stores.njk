@@ -20,7 +20,7 @@ permalink: /lojas/
           {% if s.address %}<a class="button" href="https://www.google.com/maps/search/?api=1&query={{ (s.address + ', ' + (s.city or '') + ', RS') | urlencode }}" target="_blank" rel="noopener">Abrir no Mapa</a>{% endif %}
           {% if s.instagram %}<a class="button button-secondary" href="https://instagram.com/{{ s.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}
         </div>
-        {% if s.photo %}<img class="store-photo" src="{{ s.photo }}" width="960" height="720" alt="Fachada da {{ s.name }}" loading="lazy" />{% endif %}
+        {% if s.photo %}<img class="store-photo" src="{{ s.photo }}" width="960" height="720" alt="Foto da {{ s.name }}" loading="lazy" />{% endif %}
       </div>
       <div class="store-side">
         {% if s.organizer %}
