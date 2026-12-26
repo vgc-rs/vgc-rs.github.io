@@ -37,6 +37,7 @@
   { "name": "Leonel Kettenhuber", "aliases": [], "photo": "/assets/players/leonel-kettenhuber.webp" },
   { "name": "Lucas Di Mare", "aliases": ["Lucas di Mari", "Lucas D."], "photo": "/assets/players/lucas-di-mare.webp" },
   { "name": "Lucas Gomes Moreira", "aliases": ["Lucas Moreira"], "photo": "/assets/players/lucas-gomes-moreira.webp" },
+  { "name": "Lucas Ledur", "nickname": "Oledir", "aliases": [], "photo": null },
   { "name": "Lucas Leite", "aliases": [], "photo": "/assets/players/lucas-leite.webp" },
   { "name": "Lucas Raupp", "aliases": [], "photo": "/assets/players/lucas-raupp.webp" },
   { "name": "Lucca Spier", "aliases": ["Lucca S."], "photo": null },

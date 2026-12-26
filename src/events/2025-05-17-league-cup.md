@@ -6,9 +6,11 @@ store: ehpow-nerd
 tournaments:
   - name: "EhpowNerd League Cup VG May"
     type: league-cup
-    playerCount: 4
     divisions:
       - name: Master
         players:
           - { place: 1, name: "Felipe Miller", record: "" }
+          - { place: null, name: "Aurélio Almeida", record: "" }
+          - { place: null, name: "Caju", record: "" }
+          - { place: null, name: "Lucas Ledur", record: "" }
 ---
