@@ -13,4 +13,5 @@ tournaments:
           - { place: 1, name: "Leonardo Ritter", record: "" }
           - { place: 2, name: "Felipe Miller", record: "" }
           - { place: 8, name: "Robson Bittencourt", record: "" }
+          - { place: 13, name: "Bruno Pessanha", record: "" }
 ---

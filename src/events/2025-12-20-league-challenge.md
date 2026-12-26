@@ -12,6 +12,7 @@ tournaments:
         players:
           - { place: 1, name: "Leonardo Ritter", record: "" }
           - { place: 3, name: "Felipe Miller", record: "" }
+          - { place: 6, name: "Bruno Pessanha", record: "" }
           - { place: 7, name: "Robson Bittencourt", record: "" }
           - { place: null, name: "Augusto Grovermann", record: "" }
           - { place: null, name: "Bento Ribeiro", record: "" }

@@ -11,9 +11,9 @@ tournaments:
         players:
           - { place: 1, name: "Leonardo Ritter", record: "" }
           - { place: 2, name: "Eduardo Moreira", record: "" }
+          - { place: 3, name: "Bruno Pessanha", record: "" }
           - { place: 7, name: "Robson Bittencourt", record: "" }
           - { place: null, name: "Augusto Grovermann", record: "" }
-          - { place: null, name: "Bruno Pessanha", record: "" }
           - { place: null, name: "Caju", record: "" }
           - { place: null, name: "Gustavo Felipe Sá Brito", record: "" }
           - { place: null, name: "Julia Borges", record: "" }

@@ -11,7 +11,7 @@ tournaments:
         players:
           - { place: 1, name: "Caju", record: "" }
           - { place: 2, name: "Leonardo Ritter", record: "" }
-          - { place: null, name: "Bruno Pessanha", record: "" }
+          - { place: 3, name: "Bruno Pessanha", record: "" }
           - { place: null, name: "Dario Borges Martins", record: "" }
           - { place: null, name: "Gustavo Felipe Sá Brito", record: "" }
           - { place: null, name: "Julia Borges", record: "" }
