@@ -22,7 +22,7 @@ permalink: /ranking/
       </thead>
       <tbody>
         {% for r in players %}
-          <tr class="{% if loop.first %}champion{% endif %}" data-consistency="{{ r.consistency }}" data-ratio="{{ r.ratio }}" data-matches="{{ r.matches }}" data-wins="{{ r.wins }}" data-losses="{{ r.losses }}" data-tournaments="{{ r.tournaments }}">
+          <tr class="{% if loop.first %}champion{% endif %}" data-consistency="{{ r.consistency }}" data-ratio="{{ r.ratio }}" data-matches="{{ r.matches }}" data-wins="{{ r.wins }}" data-losses="{{ r.losses }}" data-tournaments="{{ r.played }}">
             <td class="pos">{{ loop.index }}</td>
             <td class="nowrap"><a href="/jogadores/{{ r.slug }}/">{{ r.display }}</a></td>
             <td class="record"><strong>{{ r.consistency | percent }}</strong></td>
@@ -30,7 +30,7 @@ permalink: /ranking/
             <td class="record">{{ r.matches }}</td>
             <td class="record">{{ r.wins }}</td>
             <td class="record">{{ r.losses }}</td>
-            <td class="record">{{ r.tournaments }} de {{ total }}</td>
+            <td class="record">{{ r.played }} de {{ total }}</td>
           </tr>
         {% endfor %}
       </tbody>
@@ -42,9 +42,9 @@ permalink: /ranking/
 
 <section class="event-text">
   <ul>
-    <li>Considera <strong>só os torneios com placar</strong>, de todas as categorias.</li>
+    <li>A Consistência e o Ratio consideram <strong>só os torneios com placar</strong>, de todas as categorias. A coluna Torneios conta todas as participações.</li>
     <li>A ordem é pela Consistência, que junta o desempenho nas partidas (peso de 80%) com a presença nos torneios (peso de 20%). Quem jogou mais partidas e mais torneios tem um resultado mais confiável e fica na frente.</li>
-    <li>No geral, entra quem jogou pelo menos 4 torneios em {{ rankings.lastYear }} e participa com frequência ou tem uma Consistência alta. No ranking de cada ano, entra quem jogou pelo menos 4 torneios no ano.</li>
+    <li>No geral, entra quem jogou pelo menos 4 torneios com placar em {{ rankings.lastYear }} e participa com frequência ou tem uma Consistência alta. No ranking de cada ano, entra quem jogou pelo menos 4 torneios com placar no ano.</li>
   </ul>
 </section>
 

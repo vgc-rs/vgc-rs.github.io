@@ -90,6 +90,8 @@ function buildRankings(events) {
   const hidden = new Set(registry.filter(p => p.hidden).map(p => p.name))
   const results = []
   const totals = new Map()
+  const appearances = []
+  const playedTotals = new Map()
 
   for (const post of events) {
     const year = post.date.getUTCFullYear()
@@ -97,17 +99,21 @@ function buildRankings(events) {
     for (const tournament of post.data.tournaments ?? []) {
       const key = `${post.url}${tournament.type}`
       let counted = false
+      let listed = false
 
       for (const division of tournament.divisions) {
         for (const entry of division.players) {
-          const record = /^(\d+)-(\d+)-(\d+)$/.exec(entry.record ?? "")
-
-          if (!record) continue
-
           const info = canonical.get(entry.name)
           const name = info?.name ?? entry.name
 
           if (hidden.has(name)) continue
+
+          listed = true
+          appearances.push({ year, key, name })
+
+          const record = /^(\d+)-(\d+)-(\d+)$/.exec(entry.record ?? "")
+
+          if (!record) continue
 
           counted = true
           results.push({ year, key, name, display: info?.nickname ?? name, slug: slugify(info?.nickname ?? name), wins: Number(record[1]), losses: Number(record[2]) })
@@ -115,6 +121,7 @@ function buildRankings(events) {
       }
 
       if (counted) totals.set(year, (totals.get(year) ?? 0) + 1)
+      if (listed) playedTotals.set(year, (playedTotals.get(year) ?? 0) + 1)
     }
   }
 
@@ -134,15 +141,23 @@ function buildRankings(events) {
       if (r.year === lastYear) e.last.add(r.key)
     }
 
-    return rankingRows(entries, total)
+    const played = new Map()
+
+    for (const a of appearances.filter(filter)) {
+      if (!played.has(a.name)) played.set(a.name, new Set())
+      played.get(a.name).add(a.key)
+    }
+
+    return rankingRows(entries, total).map(o => ({ ...o, played: played.get(o.name).size }))
   }
-  const total = [...totals.values()].reduce((a, b) => a + b, 0)
+  const sum = counts => [...counts.values()].reduce((a, b) => a + b, 0)
+  const total = sum(totals)
   const general = collect(() => true, total).filter(o => o.last >= RANKING_MIN && (o.tournaments >= RANKING_MIN * o.years || o.consistency > 0.5))
-  const years = [...totals.keys()].sort((a, b) => b - a).map(year => ({ year, total: totals.get(year), players: collect(r => r.year === year, totals.get(year)).filter(o => o.tournaments >= RANKING_MIN) }))
+  const years = [...totals.keys()].sort((a, b) => b - a).map(year => ({ year, total: playedTotals.get(year), players: collect(r => r.year === year, totals.get(year)).filter(o => o.tournaments >= RANKING_MIN) }))
 
   general.forEach((o, i) => (o.place = i + 1))
 
-  return { lastYear, general: { total, players: general }, years }
+  return { lastYear, general: { total: sum(playedTotals), players: general }, years }
 }
 
 function seconds(time) {
