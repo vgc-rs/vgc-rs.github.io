@@ -27,12 +27,12 @@ tournaments:
         players:
           - { place: 1, name: "Augusto Groverman", record: "3-1-0" }
           - { place: 2, name: "Caju Colombo", record: "3-1-0" }
+          - { place: 4, name: "Felipe Miller", record: "1-2-0" }
           - { place: null, name: "Guga Pereira", record: "" }
           - { place: null, name: "Aurelio Almeida", record: "" }
-          - { place: null, name: "Robson Bittencourt", record: "" }
           - { place: null, name: "Rafael Costa", record: "" }
           - { place: null, name: "Paulo Henrique Moda", record: "" }
-          - { place: null, name: "Felipe Miller", record: "" }
+          - { place: 8, name: "Robson Bittencourt", record: "1-2-0" }
       - name: Senior
         players:
           - { place: 1, name: "Isaac Moreira", record: "" }

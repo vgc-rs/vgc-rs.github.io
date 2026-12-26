@@ -1,5 +1,5 @@
 ---
-title: "8º Premier Challenge"
+title: "Premier Challenge"
 date: 2024-01-20
 types: [premier-challenge]
 store: ehpow-nerd

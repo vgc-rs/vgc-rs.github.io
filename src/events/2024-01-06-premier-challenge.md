@@ -1,5 +1,5 @@
 ---
-title: "7º Premier Challenge"
+title: "Premier Challenge"
 date: 2024-01-06
 types: [premier-challenge]
 store: nerdz-cards

@@ -1,5 +1,5 @@
 ---
-title: "4º Premier Challenge"
+title: "Premier Challenge"
 date: 2023-11-25
 types: [premier-challenge]
 store: nerdz-cards

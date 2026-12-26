@@ -16,5 +16,7 @@ tournaments:
           - { place: 4, name: "Felipe Miller", record: "2-1-0" }
           - { place: 5, name: "Luiz Red", record: "1-2-0" }
           - { place: 6, name: "Bento Ribeiro", record: "1-2-0" }
-          - { place: 7, name: "Gabriel Perazolli Prestes", record: "1-2-0" }
+      - name: Senior
+        players:
+          - { place: 1, name: "Gabriel Perazolli Prestes", record: "1-2-0" }
 ---

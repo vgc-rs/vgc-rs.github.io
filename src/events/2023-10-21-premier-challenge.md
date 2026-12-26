@@ -1,5 +1,5 @@
 ---
-title: "1º Premier Challenge"
+title: "Premier Challenge"
 date: 2023-10-21
 types: [premier-challenge]
 store: ehpow-nerd

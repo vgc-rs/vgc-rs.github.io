@@ -10,10 +10,10 @@ tournaments:
     divisions:
       - name: Master
         players:
-          - { place: 1, name: "Bruno Pessanha", record: "4-0-0" }
-          - { place: 2, name: "Felipe Miller", record: "3-1-0" }
-          - { place: 3, name: "Eduardo Scotti", record: "3-1-0" }
-          - { place: 4, name: "Léo Ritter", record: "3-1-0" }
+          - { place: 1, name: "Felipe Miller", record: "5-1-0" }
+          - { place: 2, name: "Léo Ritter", record: "4-2-0" }
+          - { place: 3, name: "Bruno Pessanha", record: "4-1-0" }
+          - { place: 4, name: "Eduardo Scotti", record: "3-2-0" }
           - { place: 5, name: "Felipe Ferreira", record: "3-1-0" }
           - { place: 6, name: "Robson Bittencourt", record: "2-2-0" }
           - { place: 7, name: "Tanauã Dias", record: "2-2-0" }

@@ -1,5 +1,5 @@
 ---
-title: "12º Premier Challenge"
+title: "Premier Challenge"
 date: 2024-03-30
 types: [premier-challenge]
 store: nerdz-cards
