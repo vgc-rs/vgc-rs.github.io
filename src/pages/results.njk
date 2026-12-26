@@ -27,16 +27,15 @@ permalink: /resultados/
         <tbody>
           {% for p in group.items %}
             {% for t in p.data.tournaments %}
-              {% set pl = t.divisions[0].players %}
               <tr>
                 <td class="nowrap"><a href="{{ p.url }}">{{ p.date | day }} {{ p.date | month }}</a></td>
                 <td>{{ m.badges([t.type]) }}</td>
                 <td>{% if p.data.store %}{{ (p.data.store | store(stores)).name }}{% endif %}</td>
-                <td class="num">{{ pl.length }}</td>
-                <td class="champion"><strong>{{ pl[0].name | displayName }}</strong></td>
-                <td>{{ pl[1].name | displayName if pl[1] }}</td>
-                <td>{{ pl[2].name | displayName if pl[2] }}</td>
-                <td>{{ pl[3].name | displayName if pl[3] }}</td>
+                <td class="num">{{ t.playerCount or t.divisions[0].players.length }}</td>
+                <td class="champion">{% set p1 = t | placed(1) %}<strong>{{ p1.name | displayName if p1 }}</strong></td>
+                <td>{% set p2 = t | placed(2) %}{{ p2.name | displayName if p2 }}</td>
+                <td>{% set p3 = t | placed(3) %}{{ p3.name | displayName if p3 }}</td>
+                <td>{% set p4 = t | placed(4) %}{{ p4.name | displayName if p4 }}</td>
               </tr>
             {% endfor %}
           {% endfor %}

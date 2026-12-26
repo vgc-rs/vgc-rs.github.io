@@ -61,7 +61,7 @@ tournaments:
 Optional post text.
 ```
 
-`tournaments` is optional. A League Challenge or League Cup with more than one division also has `overall`, the names of all players in order, used by the Copa dos Campeões ranking. `venue` names a place that is not in `stores.json` and is shown when there is no `store`. `videos` is an optional list of YouTube links, shown below the photos; a `t=` in the link sets the start time. The first place of the first division is shown as the champion.
+`tournaments` is optional. A League Challenge or League Cup with more than one division also has `overall`, the names of all players in order, used by the Copa dos Campeões ranking. `venue` names a place that is not in `stores.json` and is shown when there is no `store`. `videos` is an optional list of YouTube links, shown below the photos; a `t=` in the link sets the start time. The player with `place: 1` in the first division is shown as the champion. When only some of the results are known, list only those players (`place: null` for a player whose place is unknown) and set `playerCount` in the tournament to the number of players.
 
 3. If the event has a League Challenge or League Cup, run `npm run ranking` in the data project to update `src/_data/ranking.json` (Copa dos Campeões).
 

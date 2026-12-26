@@ -162,10 +162,14 @@ function youtubeEmbed(link) {
   return `https://www.youtube-nocookie.com/embed/${id}${start ? `?start=${start}` : ""}`
 }
 
+function placed(tournament, place) {
+  return tournament.divisions[0].players.find(p => p.place === place)
+}
+
 function champions(post) {
   const tournaments = post.data.tournaments ?? []
 
-  return tournaments.map(t => ({ tournament: t, division: t.divisions[0], player: t.divisions[0].players[0] }))
+  return tournaments.map(t => ({ tournament: t, player: placed(t, 1), runnerUp: placed(t, 2) })).filter(c => c.player)
 }
 
 export default function (config) {
@@ -222,6 +226,7 @@ export default function (config) {
   config.addFilter("playerNamed", (players, name) => players.find(p => p.name === name))
   config.addFilter("percent", n => `${(n * 100).toFixed(1).replace(".", ",")}%`)
   config.addFilter("winCount", n => (n === 1 ? "1 vitória" : `${n} vitórias`))
+  config.addFilter("placed", placed)
   config.addFilter("champions", champions)
   config.addFilter("latestChampions", (posts, limit) => posts.flatMap(post => champions(post).map(c => ({ ...c, post }))).slice(0, limit))
   config.addFilter("store", (id, stores) => stores.find(s => s.id === id))

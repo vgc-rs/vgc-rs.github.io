@@ -66,11 +66,10 @@
       {% if cs.length %}
         <ul class="post-champions">
           {% for c in cs %}
-            {% set runnerUp = c.division.players[1] %}
             <li>
               {% if cs.length > 1 %}<span class="tournament-name">{{ eventTypes[c.tournament.type].name }}</span>{% endif %}
               <span><b class="placing">1º</b> <strong>{{ c.player.name | displayName }}</strong></span>
-              {% if runnerUp %}<span><b class="placing">2º</b> {{ runnerUp.name | displayName }}</span>{% endif %}
+              {% if c.runnerUp %}<span><b class="placing">2º</b> {{ c.runnerUp.name | displayName }}</span>{% endif %}
             </li>
           {% endfor %}
         </ul>
